@@ -1,0 +1,100 @@
+
+/* Overall website appearance */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5EFE3;
+    color: #333333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Website header */
+header {
+    background-color: #283D2C;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #A4AD80;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #283D2C;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main website content */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Content sections */
+section {
+    background-color: #FFFCF5;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #C99A45;
+}
+
+/* Headings */
+h2 {
+    color: #283D2C;
+    border-bottom: 2px solid #C99A45;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #6B452B;
+}
+
+/* Website images */
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Lists */
+li {
+    margin-bottom: 8px;
+}
+
+/* Links */
+main a {
+    color: #283D2C;
+    font-weight: bold;
+}
+
+/* Website footer */
+footer {
+    background-color: #283D2C;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
