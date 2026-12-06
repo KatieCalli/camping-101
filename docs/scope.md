@@ -37,6 +37,7 @@ To keep the project manageable, the following features will not be included:
 - Advanced JavaScript features.
 - Databases.
 - Additional website pages beyond the two required pages.
+- The packing checklist will focus on beginner tent camping at a campground. Specialized equipment and detailed packing lists for backpacking and RV camping will not be included.
 
 ### 5. Feedback Loops
 
@@ -82,5 +83,6 @@ The project will be considered complete when the following requirements are met:
   - retrospective.md
 - The website is publicly accessible through GitHub Pages.
 - The GitHub repository link is submitted by the assigned deadline.
+- A person with no previous camping experience can navigate from the homepage to the packing checklist and locate at least one safety tip without assistance.
 
 The instructor will evaluate the final project based on the assignment requirements and determine whether the project has been successfully completed.
